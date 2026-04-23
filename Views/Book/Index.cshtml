@@ -1,0 +1,33 @@
+@model List<AdminLibrary.Models.Book>
+
+<h2>Lista de Libros</h2>
+
+<a asp-action="Create" asp-controller="Book">Crear Libro</a>
+
+<table class="table">
+    <thead>
+    <tr>
+        <th>Título</th>
+        <th>Autor</th>
+        <th>Cantidad</th>
+        <th>Genero</th>
+        <th>Descripción</th>
+    </tr>
+    </thead>
+    <tbody>
+    @foreach (var book in Model)
+    {
+        <tr>
+            <td>@book.Title</td>
+            <td>@book.Author</td>
+            <td>@book.Stock</td>
+            <td>@book.Genre</td>
+            <td>@book.Description</td>
+            <td>
+                <a class="btn btn-info" asp-action="Edit" asp-route-id="@book.Id">Editar</a>
+                <a class="btn btn-danger"  asp-action="Delete" asp-route-id="@book.Id">Eliminar</a>
+            </td>
+        </tr>
+    }
+    </tbody>
+</table>

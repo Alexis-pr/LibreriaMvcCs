@@ -1,0 +1,16 @@
+@model List<AdminLibrary.Models.Book>
+
+<h2>Prestar libro</h2>
+
+<form asp-action="Create" method="post">
+
+    <select name="bookId">
+        @foreach (var book in Model)
+        {
+            <option value="@book.Id">@book.Title</option>
+        }
+    </select>
+
+    <button type="submit">Prestar</button>
+
+</form>
