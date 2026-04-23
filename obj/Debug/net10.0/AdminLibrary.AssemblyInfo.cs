@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AdminLibrary")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+467539ae9077593f8545c0ca12322d748bf3c216")]
 [assembly: System.Reflection.AssemblyProductAttribute("AdminLibrary")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AdminLibrary")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
